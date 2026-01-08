@@ -1,0 +1,201 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    user-select: none;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    transition: all .5s linear;
+}
+
+.wrapper {
+    padding: 0 10%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: #111;
+    align-items: center;
+    justify-content: center;
+}
+
+form {
+    width: 100%;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    color: #777;
+    align-items: center;
+}
+
+.card_container {
+    padding: 25px;
+    position: relative;
+    perspective: 1000px;
+    display: grid;
+    place-items: center;
+}
+
+#card {
+    width: 38%;
+    height: 280px;
+    border-radius: 15px;
+    position: relative;
+    transform-style: preserve-3d;
+}
+
+.frontcard {
+    width: 100%;
+    height: 100%;
+    border-radius: 15px;
+    /* background: linear-gradient(125deg, #dbaf46, #f4ca66,#f9ce66,#e6af31,#e8c061,#a1760d); */
+    background: url(https://i.pinimg.com/originals/fa/6a/fa/fa6afa853098f5b00ecb83be7d20d1cc.jpg) no-repeat center / 125%;
+    padding: 4% 10% 1%;
+    display: grid;
+    grid-gap: 2px;
+    position: absolute;
+    top: 0;
+    backface-visibility: hidden;
+    box-shadow: 10px 15px 5px #0005;
+}
+
+.img_block {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.frontcard img {
+    width: 20%;
+}
+
+.frontcard img:last-child {
+    width: 8%;
+}
+
+#cardnumberReal {
+    width: 100%;
+    font-size: 1.9em;
+    color: #fff;
+    background-color: transparent;
+    border: none;
+    pointer-events: none;
+    text-shadow: 3px 2px 2px #0002;
+}
+
+#cardnumberReal::placeholder {
+    color: #fff6;
+}
+
+.frontcard p {
+    font-size: 10px;
+    color: #b66a39;
+}
+
+.valid_thrue {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    align-items: center;
+}
+
+#dateReal {
+    display: flex;
+    font-size: 1.6em;
+    color: #fff;
+    text-shadow: 3px 2px 2px #0002;
+}
+
+#namesurnamReal {
+    font-size: 1.1em;
+    color: #b66a39;
+    background: transparent;
+    border: none;
+    pointer-events: none;
+}
+
+#namesurnamReal::placeholder {
+    color: #b66a39;
+}
+
+.backcard {
+    width: 100%;
+    height: 100%;
+    border-radius: 15px;
+    /* background: linear-gradient(125deg, #dbaf46, #f4ca66,#f9ce66,#e6af31,#e8c061,#a1760d); */
+    background: url(https://i.pinimg.com/originals/fa/6a/fa/fa6afa853098f5b00ecb83be7d20d1cc.jpg) no-repeat center / 125%;
+    display: grid;
+    backface-visibility: hidden;
+    transform: rotateY(180deg);
+    box-shadow: -10px -15px 5px #0005;
+}
+
+.backcard > *:not(.blackline) {
+    padding: 0 20px;
+}
+
+.backcard p {
+    font-size: 12px;
+    color: #b66a39;
+}
+
+.blackline {
+    width: 100%;
+    height: 50px;
+    background: #222;
+}
+
+.cvv_block {
+    width: 60%;
+    height: 50px;
+    background: repeating-linear-gradient(#ddebf4 20%,#fde4c6 38%);
+    margin-left: 20px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}   
+
+.backcard p:last-child {
+    font-size: 10px;
+    color: #856729;
+}
+
+.backcard p:not(:last-child) {
+    margin-top: 10px;
+}
+
+form input {
+    width: 40%;
+    height: 40px;
+    padding-left: 15px;
+    background: #000;
+    color: #dbaf46;
+    border: none;
+    border: 2px solid #dbaf46;
+    outline: none;
+    border-radius: 10px;
+    box-shadow: 5px 3px 2px #0008;
+}
+
+select {
+    width: 100px;
+    height: 30px;
+    background: #000;
+    color: #e8c061;
+    outline: none;
+    border: 2px solid #dbaf46;
+    padding-left: 10px;
+    box-shadow: 5px 3px 2px #0008;
+    border-radius: 5px;
+}
+
+#cvvReal {
+    background: transparent;
+    border: none;
+    text-align: right;
+    font-style: italic;
+    pointer-events: none;
+}
+

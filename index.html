@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="wrapper">
+        <form>
+            <input type="text" placeholder="Name Surname" id="namesurname">
+            <input type="text" maxlength="19" id="cardnumber" placeholder="XXXX XXXX XXXX 0221">
+            <div class="date">
+                <select id="year"></select>
+                <select id="month"></select>
+            </div>
+            <input type="password" placeholder="CCV/CVV" maxlength="3" id="cvv">
+        </form>
+        <div class="card_container">
+            <div id="card">
+                <div class="frontcard">
+                    <div class="img_block">
+                        <img src="img/chip.png" alt="">
+                        <img src="img/wifi.png" alt="">
+                    </div>
+                    <input type="text" id="cardnumberReal" placeholder="XXXX XXXX XXXX 0221">
+                    <p>3012</p>
+                    <div class="valid_thrue">
+                        <p>VALID <br>THRUE</p>
+                        <div id="dateReal">
+                            <span id="yearReal">07</span>
+                            /
+                            <span id="monthReal">10</span>
+                        </div>
+                    </div>
+                    <input type="text" id="namesurnamReal" placeholder="CARDHOLDER NAME">
+                </div>
+                <div class="backcard">
+                    <p>Lorem ipsum dolor sit amet +374 99 8855 22</p>
+                    <div class="blackline"></div>
+                    <p>AUTHORIZED SIGNATURE</p>
+                    <div class="cvv_block">
+                        <input type="text" id="cvvReal" placeholder="123">
+                    </div>
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Dolor sequi nisi doloremque sunt rerum tempora, dolorum pariatur ea illo esse eius doloribus voluptas at voluptatibus reiciendis vel culpa. Saepe dolore consequatur officiis animi aliquid vel ex ut nesciunt, est velit?</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
